@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-11-30T09:55:20Z",
+  "generatedAt": "2026-11-30T23:07:37Z",
   "stories": [
+    {
+      "title": "The Ten Best Science Books of 2026",
+      "link": "https://www.smithsonianmag.com/science-nature/the-ten-best-science-books-of-2026-180989935/",
+      "pubDate": "Mon, 30 Nov 2026 17:00:00 +0000",
+      "summary": "From one woman’s quest to find 64 butterfly species to the history of radio astronomy, these new books grabbed the attention of our science team this year",
+      "source": "Smithsonian",
+      "image": "https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/16/6f/166f0e36-e46d-42d0-b7e3-1db5d696859f/booklist-2026-science_1.jpg",
+      "pubDateIso": "2026-11-30T17:00:00+00:00"
+    },
     {
       "title": "The Six Biggest Takeaways From COP31, Which Ended Without an Agreement After Talks Broke Down",
       "link": "https://www.smithsonianmag.com/science-nature/the-six-biggest-takeaways-from-cop31-which-ended-without-an-agreement-after-talks-broke-down-180989933/",
@@ -36,15 +45,6 @@
       "source": "Smithsonian",
       "image": "https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c1/d3/c1d36890-f11c-4dcc-a1c8-5de9455f5abb/smithmag-glp1s-1126.jpg",
       "pubDateIso": "2026-11-13T15:22:31+00:00"
-    },
-    {
-      "title": "Fossil Footprints in Brazil Hint at a Cougar-Size Mammal That Walked Among Dinosaurs. It's Another Sign That Some Early Beasts Grew to Impressive Sizes After All",
-      "link": "https://www.smithsonianmag.com/science-nature/fossil-footprints-in-brazil-hint-at-a-cougar-size-mammal-that-walked-among-dinosaurs-its-another-sign-that-some-early-beasts-grew-to-impressive-sizes-after-all-180989815/",
-      "pubDate": "Fri, 06 Nov 2026 12:30:00 +0000",
-      "summary": "Don’t think of all Mesozoic mammals as meek and tiny—alongside the terrible lizards, some were giants in their own right",
-      "source": "Smithsonian",
-      "image": "https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/61/cb/61cb553e-7fc0-45ef-8b3e-bc0c63ead58e/ezgif-68b1380db3d1979b.jpg",
-      "pubDateIso": "2026-11-06T12:30:00+00:00"
     }
   ]
 }
