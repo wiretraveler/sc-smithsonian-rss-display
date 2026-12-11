@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-10T11:19:05Z",
+  "generatedAt": "2026-12-11T04:34:57Z",
   "stories": [
+    {
+      "title": "Earth's Biggest Migration Happens in the Ocean's Twilight Zone. But These Vertical Movements of Plankton, Shrimp and Fish Are in Peril, With the Whole Ecosystem at Stake",
+      "link": "https://www.smithsonianmag.com/science-nature/earths-biggest-migration-happens-in-the-oceans-twilight-zone-but-these-vertical-movements-of-plankton-shrimp-and-fish-are-in-peril-with-the-whole-ecosystem-at-stake-180989983/",
+      "pubDate": "Thu, 10 Dec 2026 16:00:00 +0000",
+      "summary": "Every night, countless creatures travel from the deep ocean to the surface to feed. Warming waters and oxygen loss are changing where they can survive, and scientists are racing to understand their movements",
+      "source": "Smithsonian",
+      "image": "https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/58/24/58247745-eee3-43e9-95a4-5fa51945e87a/dsc_0255.jpg",
+      "pubDateIso": "2026-12-10T16:00:00+00:00"
+    },
     {
       "title": "The Ten Best Science Books of 2026",
       "link": "https://www.smithsonianmag.com/science-nature/the-ten-best-science-books-of-2026-180989935/",
@@ -36,15 +45,6 @@
       "source": "Smithsonian",
       "image": "https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/f3/b3/f3b36910-3026-43b1-b991-76c1e5dc6519/hires_-_miguel_monteiro-19_copy.jpg",
       "pubDateIso": "2026-11-16T12:00:00+00:00"
-    },
-    {
-      "title": "GLP-1s Are Showing Promise Beyond Weight Loss. Could They Be 'Wonder Drugs' for Ailments Like Addiction, Dementia and Cancer?",
-      "link": "https://www.smithsonianmag.com/science-nature/glp-1s-are-showing-promise-beyond-weight-loss-could-they-be-wonder-drugs-for-ailments-like-addiction-dementia-and-cancer-180989867/",
-      "pubDate": "Fri, 13 Nov 2026 15:22:31 +0000",
-      "summary": "The medications seem to act on the brain’s reward circuitry and help regulate inflammation, which is why they might have so many positive effects. But research on many potential benefits is still preliminary, so clinical trials will truly put GLP-1s to the test",
-      "source": "Smithsonian",
-      "image": "https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c1/d3/c1d36890-f11c-4dcc-a1c8-5de9455f5abb/smithmag-glp1s-1126.jpg",
-      "pubDateIso": "2026-11-13T15:22:31+00:00"
     }
   ]
 }
