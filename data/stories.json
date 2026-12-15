@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-15T03:37:48Z",
+  "generatedAt": "2026-12-15T23:51:18Z",
   "stories": [
+    {
+      "title": "As A.I. Races Through Famous Unsolved Math Problems, Young Researchers Worry They'll Be Sacrificed to the Spectacle",
+      "link": "https://www.smithsonianmag.com/science-nature/as-ai-races-through-famous-unsolved-math-problems-young-researchers-worry-theyll-be-sacrificed-to-the-spectacle-180990038/",
+      "pubDate": "Tue, 15 Dec 2026 13:00:00 +0000",
+      "summary": "Artificial intelligence has shattered business as usual in math. Early career researchers are trying to find their footing in this changing world. But will there be a place for them?",
+      "source": "Smithsonian",
+      "image": "https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/e0/9a/e09a8763-c1e2-4472-8c71-88f92b9ccd62/smithmag-ai_and_math-12260v2.jpg",
+      "pubDateIso": "2026-12-15T13:00:00+00:00"
+    },
     {
       "title": "Earth's Biggest Migration Happens in the Ocean's Twilight Zone. But These Vertical Movements of Plankton, Shrimp and Fish Are in Peril, With the Whole Ecosystem at Stake",
       "link": "https://www.smithsonianmag.com/science-nature/earths-biggest-migration-happens-in-the-oceans-twilight-zone-but-these-vertical-movements-of-plankton-shrimp-and-fish-are-in-peril-with-the-whole-ecosystem-at-stake-180989983/",
@@ -36,15 +45,6 @@
       "source": "Smithsonian",
       "image": "https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b9/fb/b9fbbcf1-9c5a-4a52-9688-1a24f8954445/laboratori_nazionali_del_gran_sasso_infn_tqb1_2014-02.jpg",
       "pubDateIso": "2026-11-20T20:50:38+00:00"
-    },
-    {
-      "title": "Brazil’s Beautiful Blue Bird Was the Star of the Animated Hit 'Rio.’ In Real Life, Bringing the Species Back From the Brink Put It in the Middle of a Huge Drama",
-      "link": "https://www.smithsonianmag.com/science-nature/brazil-beautiful-blue-bird-star-animated-hit-rio-real-life-bringing-species-back-from-brink-180989841/",
-      "pubDate": "Mon, 16 Nov 2026 12:00:00 +0000",
-      "summary": "The Spix’s macaw disappeared from South American skies more than 30 years ago. An effort to resurrect the singular species collapsed in controversy and confusion",
-      "source": "Smithsonian",
-      "image": "https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/f3/b3/f3b36910-3026-43b1-b991-76c1e5dc6519/hires_-_miguel_monteiro-19_copy.jpg",
-      "pubDateIso": "2026-11-16T12:00:00+00:00"
     }
   ]
 }
