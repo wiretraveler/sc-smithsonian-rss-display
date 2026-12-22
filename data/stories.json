@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-22T15:15:31Z",
+  "generatedAt": "2026-12-22T20:57:37Z",
   "stories": [
+    {
+      "title": "The Ten Most Significant Science Stories of 2026",
+      "link": "https://www.smithsonianmag.com/science-nature/the-ten-most-significant-science-stories-of-2026-180990079/",
+      "pubDate": "Tue, 22 Dec 2026 17:00:00 +0000",
+      "summary": "From intense weather wrought by a “super El Niño” to a rare new species of wild cat, these were some of the moments that shaped the year in health, research, exploration and discovery",
+      "source": "Smithsonian",
+      "image": "https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/56/d3/56d36a63-2fc3-4c11-a0db-c644101ba830/smithmag-2026sciencestories-v2.jpg",
+      "pubDateIso": "2026-12-22T17:00:00+00:00"
+    },
     {
       "title": "The Top Ten Dinosaur Stories of 2026",
       "link": "https://www.smithsonianmag.com/science-nature/the-top-ten-dinosaur-stories-of-2026-180990088/",
@@ -36,15 +45,6 @@
       "source": "Smithsonian",
       "image": "https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/e0/9a/e09a8763-c1e2-4472-8c71-88f92b9ccd62/smithmag-ai_and_math-12260v2.jpg",
       "pubDateIso": "2026-12-15T13:00:00+00:00"
-    },
-    {
-      "title": "Earth's Biggest Migration Happens in the Ocean's Twilight Zone. But These Vertical Movements of Plankton, Shrimp and Fish Are in Peril, With the Whole Ecosystem at Stake",
-      "link": "https://www.smithsonianmag.com/science-nature/earths-biggest-migration-happens-in-the-oceans-twilight-zone-but-these-vertical-movements-of-plankton-shrimp-and-fish-are-in-peril-with-the-whole-ecosystem-at-stake-180989983/",
-      "pubDate": "Thu, 10 Dec 2026 16:00:00 +0000",
-      "summary": "Every night, countless creatures travel from the deep ocean to the surface to feed. Warming waters and oxygen loss are changing where they can survive, and scientists are racing to understand their movements",
-      "source": "Smithsonian",
-      "image": "https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/58/24/58247745-eee3-43e9-95a4-5fa51945e87a/dsc_0255.jpg",
-      "pubDateIso": "2026-12-10T16:00:00+00:00"
     }
   ]
 }
