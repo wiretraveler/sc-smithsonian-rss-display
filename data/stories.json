@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-21T18:38:21Z",
+  "generatedAt": "2026-12-22T01:00:18Z",
   "stories": [
+    {
+      "title": "The Top Ten Dinosaur Stories of 2026",
+      "link": "https://www.smithsonianmag.com/science-nature/the-top-ten-dinosaur-stories-of-2026-180990088/",
+      "pubDate": "Mon, 21 Dec 2026 20:00:00 +0000",
+      "summary": "This year, fossil finds revealed a horned dinosaur, a prehistoric fruit-eater and a strange, clawed hand. Meanwhile, people rallied for museums, and a skeleton fetched a record sum at auction",
+      "source": "Smithsonian",
+      "image": "https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/07/1b/071b15ce-0fc9-4b25-8b4d-c7e3279cd7c8/smithmag-2026topdinostories.jpg",
+      "pubDateIso": "2026-12-21T20:00:00+00:00"
+    },
     {
       "title": "The Massive Sandworms From 'Dune' Aren't Real. But Here's How Some of Earth's Actual Animals Became Giants",
       "link": "https://www.smithsonianmag.com/science-nature/the-massive-sandworms-from-dune-arent-real-but-heres-how-some-of-earths-actual-animals-became-giants-180990072/",
@@ -36,15 +45,6 @@
       "source": "Smithsonian",
       "image": "https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/58/24/58247745-eee3-43e9-95a4-5fa51945e87a/dsc_0255.jpg",
       "pubDateIso": "2026-12-10T16:00:00+00:00"
-    },
-    {
-      "title": "The Ten Best Science Books of 2026",
-      "link": "https://www.smithsonianmag.com/science-nature/the-ten-best-science-books-of-2026-180989935/",
-      "pubDate": "Mon, 30 Nov 2026 17:00:00 +0000",
-      "summary": "From one woman’s quest to find 64 butterfly species to the history of radio astronomy, these new books grabbed the attention of our science team this year",
-      "source": "Smithsonian",
-      "image": "https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/16/6f/166f0e36-e46d-42d0-b7e3-1db5d696859f/booklist-2026-science_1.jpg",
-      "pubDateIso": "2026-11-30T17:00:00+00:00"
     }
   ]
 }
